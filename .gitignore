@@ -73,3 +73,9 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unreal Engine generated files
+UE/assets/Binaries
+UE/assets/DerivedDataCache
+UE/assets/Intermediate
+UE/assets/Saved
